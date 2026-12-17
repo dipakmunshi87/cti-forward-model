@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+hst_data/
+*.fits
+*.npz
+numbers*.json
+fits*.json
+frames.json
+bias_levels.json
+flt_backgrounds.json
